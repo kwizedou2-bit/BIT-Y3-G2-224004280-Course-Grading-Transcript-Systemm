@@ -1,14 +1,14 @@
-# Course Grading & Transcript System
+# grading_db
 
 Lecturers enter marks; students log in to see their GPA and transcript.
 Vanilla PHP 8 + MySQL (PDO) + HTML/CSS/JS. No frameworks.
 
 ## Setup (XAMPP)
-1. Copy the `grading` folder into `C:\xampp\htdocs\` (result: `C:\xampp\htdocs\grading\index.php`).
+1. Copy the `grading_db` folder into `C:\xampp\htdocs\` (result: `C:\xampp\htdocs\grading_db\index.php`).
 2. Start **Apache** and **MySQL** in the XAMPP Control Panel.
 3. Open http://localhost/phpmyadmin → **Import** tab → choose `database/schema.sql` → Go.
 4. Import `database/seed.sql` the same way (it uses the `grading_db` database).
-5. Open http://localhost/grading/
+5. Open http://localhost/grading_db/
 
 The seed includes sample courses. To add the ten extra sample courses to an existing database without rerunning the full seed, import `database/additional_courses.sql` in phpMyAdmin; they will belong to the demo lecturer account (`lecturer1`).
 
@@ -20,7 +20,7 @@ The seed includes sample courses. To add the ten extra sample courses to an exis
 | User     | root                  |
 | Password | *(empty)*             |
 
-Change them in `config/config.php`. If the folder is not named `grading`, also change `BASE_URL` there.
+Change them in `config/config.php`. If the folder is not named `grading_db`, update `BASE_URL` there to match.
 
 ## Demo accounts (from seed.sql)
 | Role     | Username  | Password      |
